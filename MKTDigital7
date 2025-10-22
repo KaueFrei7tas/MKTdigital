@@ -1,0 +1,93 @@
+Landing - Tráfego Lucrativo
+· typescript
+            </div>
+
+
+            <div className="bg-white p-6 rounded-lg shadow-sm">
+              <h4 className="font-semibold">O que você recebe</h4>
+              <ul className="mt-4 space-y-2 text-sm text-slate-600">
+                <li>✔ Planilha de controle de anúncios</li>
+                <li>✔ Modelos de briefs e propostas</li>
+                <li>✔ E-book de gatilhos mentais</li>
+                <li>✔ Acesso à comunidade</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+
+        {/* DEPOIMENTOS */}
+        <section id="depoimentos" className="py-10">
+          <h3 className="text-2xl font-bold">Depoimentos</h3>
+          <div className="mt-6 grid sm:grid-cols-2 gap-4">
+            <blockquote className="bg-white p-6 rounded-lg shadow-sm">
+              <p className="text-slate-700">"Aprendi a montar campanhas e já recuperei meu investimento no primeiro mês!"</p>
+              <footer className="mt-3 text-xs text-slate-500">— Marina, empreendedora</footer>
+            </blockquote>
+            <blockquote className="bg-white p-6 rounded-lg shadow-sm">
+              <p className="text-slate-700">"Os modelos prontos facilitaram demais — comecei a atender clientes semana passada."</p>
+              <footer className="mt-3 text-xs text-slate-500">— Paulo, social media</footer>
+            </blockquote>
+          </div>
+        </section>
+
+
+        {/* PREÇO */}
+        <section id="preco" className="py-10">
+          <div className="max-w-3xl bg-gradient-to-r from-indigo-50 to-white p-6 rounded-xl shadow-sm">
+            <h3 className="text-2xl font-bold">Investimento</h3>
+            <p className="mt-3 text-slate-600">Valor especial de lançamento.</p>
+
+
+            <div className="mt-6 flex items-center gap-6">
+              <div>
+                <div className="text-sm text-slate-500 line-through">{course.priceOld}</div>
+                <div className="text-3xl font-extrabold">{course.price}</div>
+                <div className="text-xs text-slate-400">Pagamento único — garantia de 7 dias</div>
+              </div>
+
+
+              <div className="ml-auto">
+                <a href={course.paymentLink} className="px-6 py-3 bg-indigo-600 text-white rounded-lg font-semibold">Comprar agora</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+        {/* FAQ */}
+        <section id="faq" className="py-10">
+          <h3 className="text-2xl font-bold">Perguntas frequentes</h3>
+          <div className="mt-6 grid md:grid-cols-2 gap-4">
+            <details className="bg-white p-4 rounded-lg shadow-sm">
+              <summary className="font-semibold">Preciso ter experiência prévia?</summary>
+              <div className="mt-2 text-sm text-slate-600">Não. O curso começa do zero e vai até estratégias intermediárias.</div>
+            </details>
+            <details className="bg-white p-4 rounded-lg shadow-sm">
+              <summary className="font-semibold">Quais ferramentas preciso?</summary>
+              <div className="mt-2 text-sm text-slate-600">Meta Business, Google Ads e ferramentas básicas de criação como Canva.</div>
+            </details>
+          </div>
+        </section>
+
+
+        {/* CTA FINAL */}
+        <section className="py-12 text-center">
+          <div className="max-w-3xl mx-auto bg-gradient-to-r from-indigo-600 to-pink-500 text-white p-8 rounded-2xl shadow-lg">
+            <h3 className="text-2xl font-bold">Pronto para transformar cliques em lucro?</h3>
+            <p className="mt-3 text-sm opacity-90">Vagas limitadas — garanta sua vaga hoje e receba bônus exclusivos.</p>
+            <a href={course.paymentLink} className="mt-6 inline-block px-8 py-3 bg-white text-indigo-700 rounded-lg font-semibold">Quero acessar o curso</a>
+          </div>
+        </section>
+      </main>
+
+
+      <footer className="mt-12 py-8 border-t bg-transparent">
+        <div className="max-w-6xl mx-auto px-6 text-sm text-slate-500 flex flex-col md:flex-row justify-between gap-4">
+          <div>© {new Date().getFullYear()} {course.name}. Todos os direitos reservados.</div>
+          <div>Contato: contato@seudominio.com</div>
+        </div>
+      </footer>
+    </div>
+  );
+}
